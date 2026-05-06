@@ -1,0 +1,175 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* Navbar */
+nav {
+    background-color: #fff;
+    border-bottom: 1px solid #dbdbdb;
+    padding: 10px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-container h1 {
+    font-size: 24px;
+}
+
+.nav-container svg {
+    width: 120px;
+    height: auto;
+    max-width: 100%;
+}
+
+.nav-container ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav-container ul li {
+    margin-left: 20px;
+}
+
+.nav-container ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Main */
+.instagram-post {
+    width: 100%;
+    max-width: 400px;
+    margin: 10px 0;
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Instagram Post */
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.post-header h3 {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+}
+
+.post-footer {
+    padding: 10px;
+    text-align: left;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.left-actions {
+    display: flex;
+}
+
+.left-actions button {
+    margin-right: 15px;
+}
+
+.right-actions {
+    display: flex;
+}
+
+.actions button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.1s ease, transform 0.1s ease;
+}
+
+.actions button:hover {
+    color: #e1306c;
+}
+
+.actions button:active {
+    transform: scale(0.95);
+}
+
+.actions button svg {
+    width: 24px;
+    height: 24px;
+}
+
+.likes {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.caption {
+    margin-bottom: 5px;
+}
+
+.comments {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    background-color: #fff;
+    border-top: 1px solid #dbdbdb;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
